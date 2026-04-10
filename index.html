@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>Natural Male Health Support | UK Delivery</title>
+    <meta name="description" content="100% Natural Male Health Supplements - Superior Quality, Fast UK Delivery, No Artificial Additives.">
+    <meta name="geo.region" content="GB">
+    <meta name="geo.placename" content="United Kingdom">
+    <style>
+        /* 全局样式：增加质感背景+丰富色彩体系 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', 'Helvetica', sans-serif;
+        }
+        html, body {
+            width: 100%;
+            overflow-x: hidden;
+            line-height: 1.6;
+            color: #2A2A2A;
+            /* 主背景：保留米色质感，微调色调更温暖 */
+            background-color: #F9F7F2;
+            background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%231e5b68' fill-opacity='0.02' fill-rule='evenodd'/%3E%3C/svg%3E");
+            min-height: 100vh;
+            -webkit-min-height: 100vh;
+        }
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 5%;
+        }
+
+        /* 色彩变量：统一管理，丰富层次 */
+        :root {
+            --primary: #1E5B68; /* 主青 */
+            --primary-light: #24707F; /* 浅青 */
+            --primary-dark: #164752; /* 深青 */
+            --accent: #D4B16A; /* 暖金（新增辅助色） */
+            --accent-light: #E8C885; /* 浅金 */
+            --accent-dark: #B99850; /* 深金 */
+            --price: #C8553D; /* 价格红 */
+            --text: #2A2A2A; /* 主文本 */
+            --text-light: #4A4A4A; /* 次文本 */
+            --bg-main: #F9F7F2; /* 主背景 */
+            --bg-card: #FFFFFF; /* 卡片背景 */
+            --bg-form: #F8F7F3; /* 表单背景 */
+            --border: #E8E7E0; /* 边框色 */
+        }
+
+        /* Banner区：增加暖金高光，丰富色彩 */
+        .banner-section {
+            width: 100%;
+            position: relative;
+            padding-top: env(safe-area-inset-top);
+            box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+            margin-bottom: 1rem;
+        }
+        .banner-img {
+            width: 100%;
+            height: clamp(220px, 50vw, 400px);
+            object-fit: cover;
+            display: block;
+            filter: brightness(0.75) contrast(1.05);
+        }
+        .banner-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 5%;
+            color: #FFFFFF;
+            padding-top: env(safe-area-inset-top);
+            background: linear-gradient(to bottom, rgba(0,0,0,0.1), rgba(0,0,0,0.3));
+        }
+        .banner-title {
+            font-size: clamp(1.6rem, 6vw, 3rem);
+            font-weight: 700;
+            margin-bottom: 0.8rem;
+            text-shadow: 0 2px 8px rgba(0,0,0,0.6);
+            white-space: normal;
+            line-height: 1.2;
+        }
+        .banner-subtitle {
+            font-size: clamp(0.9rem, 3.5vw, 1.4rem);
+            max-width: 90%;
+            margin-bottom: 0;
+            text-shadow: 0 1px 6px rgba(0,0,0,0.6);
+            line-height: 1.5;
+        }
+        .banner-highlight {
+            color: var(--accent); /* 替换为暖金，更高级 */
+            font-weight: 600;
+        }
+
+        /* 产品介绍区：增加暖金点缀 */
+        .intro-section {
+            padding: 3rem 0;
+            width: 100%;
+        }
+        .section-intro {
+            text-align: center;
+            max-width: 900px;
+            margin: 0 auto;
+            font-size: clamp(0.95rem, 3vw, 1.2rem);
+            color: var(--text-light);
+            line-height: 1.7;
+            padding: 2rem 3%;
+            background-color: var(--bg-card);
+            border-radius: 12px;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.03);
+            border-top: 3px solid var(--accent); /* 新增暖金顶边，增加层次 */
+        }
+        .section-intro .highlight {
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        /* 产品套餐区：强化色彩对比，增加暖金元素 */
+        .products-section {
+            padding: 0 0 4rem;
+            width: 100%;
+        }
+        .products-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            width: 100%;
+            padding: 0 5%;
+        }
+        @media (min-width: 768px) {
+            .products-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 3rem;
+                padding: 0 5%;
+            }
+        }
+        .product-card {
+            background-color: var(--bg-card);
+            border-radius: 16px;
+            box-shadow: 0 6px 25px rgba(0,0,0,0.04), 0 2px 8px rgba(0,0,0,0.02);
+            overflow: hidden;
+            transition: all 0.4s ease;
+            width: 100%;
+            position: relative;
+            border: 1px solid rgba(0,0,0,0.02);
+        }
+        .product-card.best-value {
+            border: 2px solid var(--primary);
+            box-shadow: 0 10px 30px rgba(30, 91, 104, 0.08), 0 4px 12px rgba(0,0,0,0.04);
+            transform: translateY(-5px);
+            /* 爆款卡增加暖金角标装饰 */
+            overflow: visible;
+        }
+        /* 爆款卡新增暖金装饰角 */
+        .product-card.best-value::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 40px;
+            height: 40px;
+            background-color: var(--accent);
+            clip-path: polygon(100% 0, 0 0, 100% 100%);
+            opacity: 0.8;
+        }
+        .product-card:hover {
+            box-shadow: 0 12px 35px rgba(0,0,0,0.08);
+            transform: translateY(-8px);
+        }
+        .product-card.best-value:hover {
+            transform: translateY(-10px);
+        }
+        .best-value-badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background-color: var(--primary);
+            color: #FFFFFF;
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            z-index: 10;
+            box-shadow: 0 2px 8px rgba(30, 91, 104, 0.3);
+        }
+        .product-img {
+            width: 100%;
+            height: clamp(200px, 45vw, 280px);
+            object-fit: cover;
+            filter: brightness(0.98) contrast(1.02);
+        }
+        .product-info {
+            padding: 1.8rem 1.5rem;
+            border-top: 1px solid rgba(0,0,0,0.03);
+        }
+        .product-name {
+            font-size: clamp(1.2rem, 4vw, 1.5rem);
+            margin-bottom: 1rem;
+            color: var(--text);
+            font-weight: 700;
+        }
+        .product-desc {
+            color: var(--text-light);
+            margin-bottom: 1.5rem;
+            font-size: clamp(0.9rem, 3vw, 1.05rem);
+            line-height: 1.6;
+        }
+        .product-desc .natural {
+            color: var(--primary);
+            font-weight: 600;
+        }
+        .product-price {
+            font-size: clamp(1.4rem, 4vw, 1.8rem);
+            font-weight: bold;
+            color: var(--price);
+            margin-bottom: 0.5rem;
+        }
+        .product-saving {
+            font-size: 0.9rem;
+            color: var(--primary);
+            font-weight: 600;
+            display: inline-block;
+            padding: 0.2rem 0.8rem;
+            background-color: rgba(30, 91, 104, 0.06);
+            border-radius: 12px;
+            /* 优惠标签增加暖金边框 */
+            border: 1px solid rgba(212, 177, 106, 0.2);
+        }
+
+        /* 核心修改：引导区改为标题+服务标签结构 */
+        .cta-section {
+            padding: 3rem 0;
+            width: 100%;
+            text-align: center;
+        }
+        /* 标题式引导文案 */
+        .cta-title {
+            font-size: clamp(1.4rem, 5vw, 2rem);
+            font-weight: 700;
+            color: var(--text);
+            margin-bottom: 1.5rem;
+            line-height: 1.3;
+        }
+        .cta-title .highlight {
+            color: var(--primary);
+        }
+        /* 服务标签组（隐私配送/7*24服务等） */
+        .cta-tags {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 5%;
+        }
+        .cta-tag {
+            padding: 0.8rem 1.5rem;
+            background-color: var(--bg-card);
+            border-radius: 50px;
+            font-size: clamp(0.9rem, 3vw, 1.05rem);
+            color: var(--text);
+            font-weight: 600;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+            /* 标签增加暖金左边框，丰富视觉 */
+            border-left: 3px solid var(--accent);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        /* 标签图标（简化的文字图标，无需引入字体） */
+        .cta-tag::before {
+            content: '✓';
+            color: var(--accent);
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+
+        /* 订单表单区：增加色彩层次，按钮渐变更丰富 */
+        .order-section {
+            padding: 4rem 0;
+            background-color: var(--bg-form);
+            width: 100%;
+            box-shadow: 0 -4px 20px rgba(0,0,0,0.03);
+            /* 表单区增加暖金顶边 */
+            border-top: 1px solid var(--accent-light);
+        }
+        .order-form {
+            width: 90%;
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: var(--bg-card);
+            padding: clamp(1.5rem, 5vw, 3rem);
+            border-radius: 16px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.05);
+            border: 1px solid rgba(0,0,0,0.02);
+            /* 表单卡片增加暖金底边框 */
+            border-bottom: 3px solid var(--accent-light);
+        }
+        .form-group {
+            margin-bottom: 1.5rem;
+            width: 100%;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 0.6rem;
+            font-weight: 600;
+            color: var(--text);
+            font-size: clamp(0.95rem, 3vw, 1.1rem);
+        }
+        .form-group input, 
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 1rem 1.2rem;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            font-size: clamp(0.9rem, 3vw, 1.05rem);
+            font-family: inherit;
+            transition: all 0.3s ease;
+            background-color: #FAFAF5;
+        }
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(30, 91, 104, 0.1);
+            background-color: var(--bg-card);
+            /* 聚焦时增加暖金高光 */
+            box-shadow: 0 0 0 3px rgba(30, 91, 104, 0.1), 0 0 0 1px var(--accent-light);
+        }
+        .pay-btn {
+            width: 100%;
+            padding: 1.2rem;
+            border: none;
+            border-radius: 10px;
+            font-size: clamp(1rem, 3vw, 1.25rem);
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            /* 按钮渐变：主青+暖金，更丰富 */
+            background: linear-gradient(135deg, var(--primary), var(--primary-light), var(--accent-dark));
+            background-size: 200% 200%;
+            color: #FFFFFF;
+            box-shadow: 0 4px 15px rgba(30, 91, 104, 0.2);
+            animation: gradientShift 8s ease infinite;
+        }
+        /* 按钮渐变动画 */
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        .pay-btn:hover {
+            background: linear-gradient(135deg, var(--primary-dark), var(--primary), var(--accent));
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(30, 91, 104, 0.3);
+        }
+
+        /* 页脚：增加暖金点缀 */
+        footer {
+            padding: 2rem 0;
+            text-align: center;
+            width: 100%;
+            background-color: var(--primary-dark);
+            color: #E1E5E8;
+            padding-bottom: calc(2rem + env(safe-area-inset-bottom));
+            /* 页脚增加暖金顶边 */
+            border-top: 2px solid var(--accent);
+        }
+        footer p {
+            font-size: clamp(0.85rem, 2.5vw, 1rem);
+            opacity: 0.9;
+            max-width: 90%;
+            margin: 0 auto;
+            line-height: 1.5;
+        }
+        footer p span {
+            color: var(--accent);
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <!-- Banner区 -->
+    <section class="banner-section">
+        <img src="【你的Banner图片链接】" alt="Natural Male Health Support" class="banner-img">
+        <div class="banner-overlay">
+            <h1 class="banner-title">100% Natural Male Health Support</h1>
+            <p class="banner-subtitle">
+                <span class="banner-highlight">No Artificial Additives • No Harmful Chemicals</span>
+                <br>Superior to mainstream products with pure natural ingredients – Fast UK Delivery
+            </p>
+        </div>
+    </section>
+
+    <!-- 产品介绍区 -->
+    <section class="intro-section">
+        <div class="container">
+            <p class="section-intro">
+                Our formula is crafted with <span class="highlight">100% natural, sustainably-sourced ingredients</span> – no fillers, no synthetics, just pure support for male health. Unlike mass-market alternatives, our products are designed for maximum efficacy and safety.
+            </p>
+        </div>
+    </section>
+
+    <!-- 产品套餐区 -->
+    <section class="products-section">
+        <div class="container">
+            <div class="products-grid">
+                <!-- 尝试装 -->
+                <div class="product-card">
+                    <img src="【你的套餐1图片链接】" alt="Trial Pack" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-name">Trial Pack</h3>
+                        <p class="product-desc">
+                            Starter pack of our <span class="natural">100% natural formula</span> – perfect to experience the benefits of pure, chemical-free support. Free UK delivery included.
+                        </p>
+                        <div class="product-price">£99.00</div>
+                    </div>
+                </div>
+
+                <!-- 爆款装 -->
+                <div class="product-card best-value">
+                    <div class="best-value-badge">BEST VALUE</div>
+                    <img src="【你的套餐2图片链接】" alt="Best-Seller Pack" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-name">Best-Seller Pack</h3>
+                        <p class="product-desc">
+                            Our most popular bundle of <span class="natural">100% natural formula</span> – save £98 compared to single purchases. Ideal for long-term support, free worldwide delivery included.
+                        </p>
+                        <div class="product-saving">SAVE £98 • BEST VALUE</div>
+                        <div class="product-price">£199.00</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 核心修改：引导区（标题+服务标签） -->
+    <section class="cta-section">
+        <div class="container">
+            <!-- 标题式引导文案（简短直接） -->
+            <h2 class="cta-title">Get Your <span class="highlight">Natural Health Support</span> Today</h2>
+            <!-- 服务标签组（移除100%退款保障，保留核心卖点） -->
+            <div class="cta-tags">
+                <div class="cta-tag">Discreet Privacy Delivery</div>
+                <div class="cta-tag">24/7 UK Customer Support</div>
+                <div class="cta-tag">Fast & Secure Checkout</div>
+                <!-- 已删除：<div class="cta-tag">100% Money Back Guarantee</div> -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 订单表单区 -->
+    <section class="order-section">
+        <div class="container">
+            <form id="orderForm" class="order-form" 
+                  action="https://docs.google.com/forms/d/e/1FAIpQLSdZmdje2jCUueRenNT8/formResponse" 
+                  method="POST" target="_blank">
+                
+                <input type="hidden" name="cmd" value="_xclick">
+                <input type="hidden" name="business" value="YOUR_PAYPAL_EMAIL">
+                <input type="hidden" name="currency_code" value="GBP">
+                <input type="hidden" id="paypalAmount" name="amount" value="99.00">
+                <input type="hidden" id="paypalItemName" name="item_name" value="Trial Pack - £99.00">
+
+                <div class="form-group">
+                    <label for="fullname">Full Name (Required)</label>
+                    <input type="text" id="fullname" name="entry.1000000" placeholder="e.g. John Smith" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address (Required)</label>
+                    <input type="email" id="email" name="entry.1000001" placeholder="e.g. john@example.co.uk" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number (Required)</label>
+                    <input type="tel" id="phone" name="entry.1000002" placeholder="e.g. +44 7911 123456" required>
+                </div>
+                <div class="form-group">
+                    <label for="address">Shipping Address (Required)</label>
+                    <textarea id="address" name="entry.1000003" rows="3" placeholder="Full address including postcode (e.g. 123 High Street, London, SW1A 1AA, UK)" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="package">Select Your Package (Required)</label>
+                    <select id="package" name="entry.1000004" required onchange="updatePayPalParams()">
+                        <option value="Trial Pack - £99.00" data-price="99.00">Trial Pack - £99.00</option>
+                        <option value="Best-Seller Pack - £199.00 (Save £98)" data-price="199.00">Best-Seller Pack - £199.00 (Save £98)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="notes">Special Delivery Notes (Optional)</label>
+                    <textarea id="notes" name="entry.1000005" rows="2" placeholder="Any special requests for delivery"></textarea>
+                </div>
+
+                <button type="button" class="pay-btn" onclick="submitOrder()">Complete Order & Pay Now</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer>
+        <div class="container">
+            <p>100% Natural Ingredients • Fast & Discreet Delivery • UK Based Support<br>
+            © 2025 - <span>All Rights Reserved</span>. For adult use only.</p>
+        </div>
+    </footer>
+
+    <script>
+        function updatePayPalParams() {
+            const packageSelect = document.getElementById('package');
+            const selectedOption = packageSelect.options[packageSelect.selectedIndex];
+            const price = selectedOption.getAttribute('data-price');
+            const itemName = selectedOption.value;
+            
+            document.getElementById('paypalAmount').value = price;
+            document.getElementById('paypalItemName').value = itemName;
+        }
+
+        function submitOrder() {
+            const form = document.getElementById('orderForm');
+            form.submit();
+
+            setTimeout(() => {
+                const paypalForm = document.createElement('form');
+                paypalForm.method = 'POST';
+                paypalForm.action = 'https://www.paypal.com/cgi-bin/webscr';
+                paypalForm.target = '_top';
+
+                const paypalParams = form.querySelectorAll('input[name="cmd"], input[name="business"], input[name="currency_code"], input[name="amount"], input[name="item_name"]');
+                paypalParams.forEach(param => {
+                    const input = document.createElement('input');
+                    input.type = 'hidden';
+                    input.name = param.name;
+                    input.value = param.value;
+                    paypalForm.appendChild(input);
+                });
+
+                document.body.appendChild(paypalForm);
+                paypalForm.submit();
+            }, 1000);
+        }
+    </script>
+</body>
+</html>
